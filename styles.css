@@ -1,0 +1,101 @@
+:root {
+    --primary: #1a237e;
+    --secondary: #c5a059;
+    --accent: #0d47a1;
+    --bg-body: #f8f9fa;
+    --text-main: #212121;
+    --white: #ffffff;
+    --transition: all 0.3s ease;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+  }
+
+  .brand {
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--white);
+    text-transform: uppercase;
+  }
+  
+  .main-header {
+    padding: 1.5rem 5%;
+  }
+  
+  .main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: var(--primary);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .nav-menu a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 5px 10px;
+    transition: var(--transition);
+    border-radius: 5px;
+  }
+  
+  .nav-menu a:hover {
+    background: var(--secondary);
+    color: var(--primary);
+  }
+  
+  .hero-wrap {
+    height: 60vh;
+    background: linear-gradient(rgba(26, 35, 126, 0.8), rgba(26, 35, 126, 0.8)), url("universidad-1.jpg") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+  }
+  
+  .section-padding { padding: 60px 10%; }
+  
+  .grid-auto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .card-item {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: var(--transition);
+    cursor: pointer;
+    border-top: 5px solid var(--secondary);
+  }
+  
+  .card-item:hover { transform: translateY(-5px); }
+  
+  .info-panel { display: none; padding: 20px; background: #fff; border: 1px solid #ddd; margin-top: -10px; border-radius: 0 0 12px 12px; }
+  
+  .btn {
+    background: var(--secondary);
+    color: var(--primary);
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+  }

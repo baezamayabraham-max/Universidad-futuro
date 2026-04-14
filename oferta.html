@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Oferta Académica</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="brand">🎓 UNIVERSIDAD FUTURO</div>
+        
+        <nav class="nav-menu">
+          <a href="index.html">Inicio</a>
+          <a href="oferta.html">Oferta</a>
+          <a href="programas.html">Programas</a>
+          <a href="libreria.html">Librería</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="admisiones.html">Admisiones</a>
+        </nav>
+      </header>
+
+  <section class="section-padding">
+    <h2>Nuestras Facultades</h2>
+    <div class="grid-auto">
+      
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Ingeniería y Arquitectura</h3>
+          <small>Clic para ver carreras</small>
+        </div>
+        <div class="info-panel">
+          <p>Enfoque en diseño estructural y desarrollo de software moderno.</p>
+          <ul>
+            <li>Ingeniería Civil</li>
+            <li>Sistemas Computacionales</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Negocios y Leyes</h3>
+          <small>Clic para ver carreras</small>
+        </div>
+        <div class="info-panel">
+          <p>Liderazgo empresarial con visión global y ética legal.</p>
+          <ul>
+            <li>Administración de Empresas</li>
+            <li>Derecho Corporativo</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Ciencias de la Salud</h3>
+          <small>Clic para ver carreras</small>
+        </div>
+        <div class="info-panel">
+          <p>Formación médica con laboratorios de simulación avanzada.</p>
+          <ul>
+            <li>Enfermería</li>
+            <li>Nutrición y Dietética</li>
+            <li>Psicología Clínica</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Artes y Diseño</h3>
+          <small>Clic para ver carreras</small>
+        </div>
+        <div class="info-panel">
+          <p>Explora tu creatividad con herramientas digitales de vanguardia.</p>
+          <ul>
+            <li>Diseño Gráfico Digital</li>
+            <li>Animación 3D</li>
+            <li>Artes Visuales</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Ciencias Sociales</h3>
+          <small>Clic para ver carreras</small>
+        </div>
+        <div class="info-panel">
+          <p>Análisis y comprensión del entorno humano y social.</p>
+          <ul>
+            <li>Relaciones Internacionales</li>
+            <li>Comunicación Social</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Turismo y Gastronomía</h3>
+          <small>Clic para ver carreras</small>
+        </div>
+        <div class="info-panel">
+          <p>Alta cocina y gestión de servicios turísticos globales.</p>
+          <ul>
+            <li>Gastronomía</li>
+            <li>Administración Hotelera</li>
+          </ul>
+        </div>
+      </div>
+
+    </div> 
+  </section>
+
+  <script>
+    function showInfo(el) {
+      const panel = el.nextElementSibling;
+      panel.style.display = panel.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>

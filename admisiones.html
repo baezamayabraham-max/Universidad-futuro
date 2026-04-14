@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Admisiones | Universidad Futuro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="brand">🎓 UNIVERSIDAD FUTURO</div>
+        
+        <nav class="nav-menu">
+          <a href="index.html">Inicio</a>
+          <a href="oferta.html">Oferta</a>
+          <a href="programas.html">Programas</a>
+          <a href="libreria.html">Librería</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="admisiones.html">Admisiones</a>
+        </nav>
+      </header>
+
+  <section class="section-padding" style="max-width:500px; margin:auto;">
+    <h2>Inicia tu proceso de admisión</h2>
+    <form id="miFormulario">
+        <input type="text" id="nombres" placeholder="Nombres" required style="width:100%; padding:12px; margin-bottom:10px;">
+        <input type="text" id="apellidos" placeholder="Apellidos" required style="width:100%; padding:12px; margin-bottom:10px;">
+        <select id="carrera" required style="width:100%; padding:12px; margin-bottom:10px;">
+          <option value="">Selecciona tu carrera de interés</option>
+          <option>Ingeniería de Software</option>
+          <option>Negocios Internacionales</option>
+          <option>Arquitectura</option>
+          <option>Diseño Grafico Digital</option>
+          <option>Robotica</option>
+          <option>Turismo</option>
+          <option>Gastronomía</option>
+          <option>Nutricion</option>
+          <option>Derecho</option>
+        </select>
+        <button type="submit" class="btn" style="width:100%;">Enviar Solicitud</button>
+    </form>
+    <p id="mensaje" style="margin-top:20px; font-weight:bold; color:var(--primary);"></p>
+  </section>
+
+  <script>
+  const url = "https://script.google.com/macros/s/AKfycbyRNOrNzTS9n4JaMWJX6PoZMyeBwG2Z-bjkXDDLUkHM9QC8PD5J4UifnbBexNLkCJTMkA/exec"; 
+
+  document.getElementById("miFormulario").addEventListener("submit", function(e){
+    e.preventDefault();
+    
+    const btn = e.target.querySelector("button");
+    const mensajeImg = document.getElementById("mensaje");
+    
+    btn.innerText = "Enviando solicitud...";
+    btn.disabled = true;
+
+    const datos = {
+      nombres: document.getElementById("nombres").value,
+      apellidos: document.getElementById("apellidos").value,
+      carrera: document.getElementById("carrera").value
+    };
+
+    fetch(url, {
+      method: "POST",
+      mode: "no-cors",
+      headers: {
+        "Content-Type": "text/plain;charset=utf-8"
+      },
+      body: JSON.stringify(datos)
+    }) 
+    .then(() => {
+
+      mensajeImg.innerHTML = "¡Solicitud de admisión enviada correctamente! ✔️";
+      mensajeImg.style.color = "#1a237e";
+      document.getElementById("miFormulario").reset();
+    })
+    .catch(error => {
+      mensajeImg.innerHTML = "Error al conectar con el servidor ❌";
+      mensajeImg.style.color = "red";
+      console.error("Error detallado:", error);
+    })
+    .finally(() => {
+      btn.innerText = "Enviar Solicitud";
+      btn.disabled = false;
+    });
+  });
+</script>
+
+</body>
+</html>

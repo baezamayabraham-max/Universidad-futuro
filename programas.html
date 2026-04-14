@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Programas Académicos | Universidad Futuro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="brand">🎓 UNIVERSIDAD FUTURO</div>
+        
+        <nav class="nav-menu">
+          <a href="index.html">Inicio</a>
+          <a href="oferta.html">Oferta</a>
+          <a href="programas.html">Programas</a>
+          <a href="libreria.html">Librería</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="admisiones.html">Admisiones</a>
+        </nav>
+      </header>
+
+  <section class="section-padding">
+    <h2>Nuestras Modalidades</h2>
+    <div class="grid-auto">
+      
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Licenciaturas Presenciales</h3>
+          <small>Hacer clic para ver más</small>
+        </div>
+        <div class="info-panel">
+          <p>Formación académica en campus con laboratorios especializados y vida estudiantil activa.</p>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Maestrías y Posgrados</h3>
+          <small>Hacer clic para ver más</small>
+        </div>
+        <div class="info-panel">
+          <p>Especializaciones diseñadas para profesionales que buscan liderar en su área laboral.</p>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Licenciaturas Online</h3>
+          <small>Hacer clic para ver más</small>
+        </div>
+        <div class="info-panel">
+          <p>Estudia a tu propio ritmo desde cualquier lugar con nuestra plataforma virtual de última generación.</p>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Carreras Ejecutivas</h3>
+          <small>Hacer clic para ver más</small>
+        </div>
+        <div class="info-panel">
+          <p>Diseñadas para adultos que trabajan, con horarios flexibles en fines de semana o turnos nocturnos.</p>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Intercambios Internacionales</h3>
+          <small>Hacer clic para ver más</small>
+        </div>
+        <div class="info-panel">
+          <p>Convenios con universidades en más de 20 países para que vivas una experiencia global.</p>
+        </div>
+      </div>
+
+      <div class="service-box">
+        <div class="card-item" onclick="showInfo(this)">
+          <h3>Educación Continua</h3>
+          <small>Hacer clic para ver más</small>
+        </div>
+        <div class="info-panel">
+          <p>Cursos cortos, diplomados y certificaciones para mantenerte actualizado en el mundo laboral.</p>
+        </div>
+      </div>
+
+    </div> 
+  </section>
+
+  <script>
+    function showInfo(el) {
+      const panel = el.nextElementSibling;
+      panel.style.display = panel.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
